@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Jura:wght@300..700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-image: url(images/ellie.png);
+    background-repeat: no-repeat;
+}
+.banner{
+    text-align: center;
+    padding-bottom: 18%;
+    color: white;
+    font-size: 80px;
+    font-family: "Comfortaa", sans-serif;
+}
+.final{
+    padding:25% 10%;
+    background-image: url(images/joel.png);
+    background-repeat: no-repeat;
+    font-family: "Comfortaa", sans-serif;
+    font-size:57px;
+    padding:1% 10%;
+    color:white;
+    height: 690px;
+}
+.a{
+    padding:23% 30%;
+    background-image: url(images/tlou.png);
+    background-repeat: no-repeat;
+    font-family: "Comfortaa", sans-serif;
+    font-size:37.1px;
+    padding:1% 9%;
+    color:white;
+    text-align: center;
+    height: 990px;
+}
+.b{
+    padding:29% 30%;
+    background-image: url(images/omg.png);
+    background-repeat: no-repeat;
+    font-family: "Comfortaa", sans-serif;
+    font-size:65px;
+    padding:18% 1%;
+    color:white;
+    height: 460px;
+}
+.c{
+    padding:21% 30%;
+    background-image: url(images/pole.png);
+    background-repeat: no-repeat;
+    font-family: "Comfortaa", sans-serif;
+    font-size:30px;
+    padding:1% 9%;
+    color:black;
+    text-align: center;
+    font-weight: 1000;
+    height: 880px;
+}
+.d{
+    padding:29% 30%;
+    background-image: url(images/image\ 14.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: "Comfortaa", sans-serif;
+    font-size:65px;
+    padding:12% 10%;
+    color:black;
+    height: 645px;
+}
+.e{
+    padding:12% 0%;
+    background-image: url(images/image\ 17.png);
+    background-repeat: no-repeat;
+    color: white;
+    font-family: "Jura", sans-serif;
+    height: 710px;
+}
+.okak{
+    font-family: "Comfortaa", sans-serif;
+    
+}
+.pp{
+    font-family: "Jura", sans-serif;
+    position: absolute;
+    right:60%;
+    top:485%;
+    font-size:90px;
+}
+.io{
+    font-family: "Jura", sans-serif;
+    position: absolute;
+    right:20%;
+    top:485%;
+    font-size:90px;
+}
+.m{
+    font-family: "Jura", sans-serif;
+    padding: 3px;
+}
+.p{
+    text-align: center;
+    font-size: 80px;
+}
+.x{
+    text-align: center;
+    font-size: 95px;
+}
+.n{
+    position: absolute;
+    right:1%;
+    top:372%;
+    font-size:90px;
+
+}
+.v{
+     text-align: center;
+     font-size:95px;
+
+}
+.f{
+    position: absolute;
+    right:1%;
+    top:655%;
+    font-size:90px;
+}
+.z{
+    position: absolute;
+    right:40%;
+}
+a{
+    color:white;
+    font-size: 23px;
+}
+.po{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+.xo{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 5px;
+}
+.mm{
+    position: absolute;
+    right:57%;
+    top:395%;
+}
+.l{
+    position: absolute;
+    right:13%;
+    top: 395%;
+}
+.ooo{
+    position: absolute;
+    right:57%;
+    top: 680%;
+}
+.oo{
+    position: absolute;
+    right:13%;
+    top: 680%;
+}
+.rr{
+    font-family: "Jura", sans-serif;
+    position: absolute;
+    right:62%;
+    top: 770%;
+}
+.uu{
+    font-family: "Jura", sans-serif;
+    position: absolute;
+    right:18%;
+    top: 770%;
+}
+
+.lm{
+    font-family: "Comfortaa", sans-serif;
+    position: absolute;
+    right:15%;
+    top:800%;
+    font-size:90px;
+    color:white;
+}
+.one{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 7px;
+    font-size:40px;
+}
+footer{
+    background-image: url(images/listt.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 40px;
+    text-align: center;
+    padding-top: 25px;
+    color:white;
+    font-family: "Comfortaa", sans-serif;
+    font-size: 8px;
+}  
+.loll{
+    font-size: 9px;
+    color:white;
+    font-family: "Comfortaa", sans-serif;
+}
+
+
+
+
+
+
+
+
+
